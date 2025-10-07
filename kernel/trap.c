@@ -81,8 +81,12 @@ usertrap(void)
     kexit(-1);
 
   // give up the CPU if this is a timer interrupt.
-  if(which_dev == 2)
+  // give up the CPU if this is a timer interrupt.
+  if(which_dev == 2){
+    struct proc *p2 = myproc();
+    if(p2) p2->cputime++;   // count one tick of CPU time
     yield();
+}
 
   prepare_return();
 
