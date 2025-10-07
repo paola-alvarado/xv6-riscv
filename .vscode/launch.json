@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/paolaalvarado/Desktop/utep/a_os/HW2OS/xv6-riscv/user",
+      "program": "/Users/paolaalvarado/Desktop/utep/a_os/HW2OS/xv6-riscv/user/build/Debug/outDebug"
+    }
+  ]
+}
